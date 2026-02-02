@@ -1,0 +1,15 @@
+[project]
+name = "parent-child-chunker"
+version = "0.1.0"
+description = "Deterministic parent–child chunking for Markdown documents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+langchain = ["langchain-core"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
